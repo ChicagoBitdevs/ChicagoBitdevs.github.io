@@ -42,7 +42,7 @@ UPGRADE TO ECLAIR v0.14.0 OR LATER!!!
 
 <https://bitcoinops.org/en/newsletters/2026/10/02/#depots-for-probabilistic-lightning-channels>
 
-<https://gist.github.com/xstoicunicornx/0aec62bb0d918b710c72d654b3bce7b6>  
+[Depots summary](/summaries/2026-10-08-depots/)  
 
 ## Improvements in Utreexo initial block download
 
@@ -75,7 +75,7 @@ On Monday 5 Oct an attacker exploited a bug in Second's Ark server boarding flow
 Sips showed the two rules introduced by BIP54 are enough. With both in place, there's a hard ceiling on how many blocks a chain can have, given how much time has passed and how much mining work went into it
 
 <https://delvingbitcoin.org/t/bounds-on-chain-length-with-bip-54-timewarp-fixes/2899>  
-<https://gist.github.com/xstoicunicornx/d73805c930a1c71f5f766a3c6d525b5b>  
+[BIP-54 chain length summary](/summaries/2026-10-08-bip54-timewarp-chain-length/)  
 
 ## Bitcoin Lightning support merged into x402 Specification
 
